@@ -1,0 +1,17 @@
+# DataMask 项目依赖
+# 银行聊天机器人本地脱敏层
+
+# NLP 核心库
+spacy>=3.7.0
+
+# Web 框架
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.0.0
+
+# 中文语言模型（需要单独下载，参考 README.md）
+# 安装命令: python -m spacy download zh_core_web_sm
+
+# 可选：如果需要更好的性能，可以使用更大的模型
+# zh_core_web_lg
+# zh_core_web_trf
